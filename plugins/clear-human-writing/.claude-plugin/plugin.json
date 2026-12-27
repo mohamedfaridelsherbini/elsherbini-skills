@@ -1,0 +1,10 @@
+{
+  "name": "clear-human-writing",
+  "version": "1.0.0",
+  "description": "Write and edit Arabic or English prose so it reads as specific and natural.",
+  "author": {
+    "name": "Mohamed Farid ElSherbini"
+  },
+  "license": "CC-BY-SA-4.0",
+  "repository": "https://github.com/mohamedfaridelsherbini/elsherbini-skills"
+}

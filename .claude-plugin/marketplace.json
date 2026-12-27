@@ -1,0 +1,9 @@
+{
+  "name": "elsherbini-skills",
+  "description": "Skills for product design, delivery and writing",
+  "owner": { "name": "Mohamed Farid ElSherbini" },
+  "plugins": [
+    { "name": "pen-product-design", "source": "./plugins/pen-product-design", "description": "Take a software product from business case to UML, UI design and code, in any language." },
+    { "name": "clear-human-writing", "source": "./plugins/clear-human-writing", "description": "Write and edit Arabic or English prose so it reads as specific and natural." }
+  ]
+}
