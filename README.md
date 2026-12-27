@@ -21,6 +21,13 @@ Install one or both. They then work in all your projects.
 
 ### Claude app (web or desktop)
 
+1. Go to [claude.ai/plugins](https://claude.ai/plugins) and select **Add**, then **Add marketplace**.
+2. Enter `mohamedfaridelsherbini/elsherbini-skills`.
+3. Turn on **Sync automatically** to receive updates.
+4. Install the skill you want.
+
+To install a single file without updates instead:
+
 1. Download the `SKILL.md` you want:
    - [pen-product-design](plugins/pen-product-design/skills/pen-product-design/SKILL.md)
    - [clear-human-writing](plugins/clear-human-writing/skills/clear-human-writing/SKILL.md)
@@ -76,6 +83,13 @@ claude plugin install clear-human-writing@elsherbini-skills
 ثبّت واحدة أو الاتنين، وهيشتغلوا في كل مشاريعك.
 
 ### التثبيت في تطبيق Claude
+
+1. افتح [claude.ai/plugins](https://claude.ai/plugins)، ودوس **Add** وبعدها **Add marketplace**.
+2. اكتب `mohamedfaridelsherbini/elsherbini-skills`.
+3. شغّل **Sync automatically** عشان التحديثات توصلك.
+4. ثبّت الـ skill اللي عايزها.
+
+أو نزّل ملف واحد من غير تحديثات:
 
 1. افتح ملف [pen-product-design](plugins/pen-product-design/skills/pen-product-design/SKILL.md) أو [clear-human-writing](plugins/clear-human-writing/skills/clear-human-writing/SKILL.md)، ودوس **Download raw file**.
 2. افتح [claude.ai/plugins](https://claude.ai/plugins)، ودوس **Add** وبعدها **Upload plugin**.
